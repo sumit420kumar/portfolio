@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/sumit420kumar/portfolio/issues"
   },
-  "homepage": "https://github.com/sumit420kumar/portfolio#readme"
+  "homepage": "https://github.com/sumit420kumar/portfolio#readme",
+  "dependencies": {
+    "node": "^27.0.0-alpha.0.3.0"
+  }
 }
